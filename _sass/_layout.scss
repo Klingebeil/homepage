@@ -712,6 +712,12 @@ details[open] > summary {
 	margin: 20px 0px 50px 20px;
 }
 
+/* REFERENCE LIST */
+.reference-list {
+	margin-top: $spacing-medium;
+	border-top: 1px dashed $dark-grey;
+}
+
 /* -- WIKI -- */
 /* BREADCRUMBS NAVIGATION */
 #breadcrumbs {
