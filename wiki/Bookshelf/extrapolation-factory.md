@@ -1,4 +1,5 @@
 ---
+reference-id: G-20210101-01
 layout: book 
 title: "Extrapolation Factory — Operator's Manual"
 author: Elliott P. Montgomery, Chris Woebken 

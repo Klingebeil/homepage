@@ -1,4 +1,5 @@
 ---
+reference-id: P-20260504-00
 layout: portfolio
 title: "Hype Literacy Toolkit"
 date: 2026-05-04

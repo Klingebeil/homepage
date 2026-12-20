@@ -1,4 +1,5 @@
 ---
+reference-id: B-20200901-00
 layout: post
 language: de
 title: VUCA, BANI & The New Normal

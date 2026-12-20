@@ -1,12 +1,13 @@
 ---
+reference-id: G-20210111-07
 layout: wikicrumb 
 title: Minimal Supportable Product
 first-commit: 2021-01-11
 last-updated: 2022-12-18
-linked-notes:
-- stewardship
-- dark_matter
-- trojan-horses
+references:
+  - G-20230730-00
+  - G-20210111-06
+  - G-20210101-06
 ---
 # Minimal Supportable Product
 

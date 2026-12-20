@@ -888,6 +888,27 @@ details[open] > summary {
 	}
 }
 
+.diagram {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+
+	// Pele styling
+    --pele-fg: #{$main-txt-color};
+    --pele-line: #{$main-txt-color};
+    --pele-surface: #{$light-grey};
+    --pele-accent: #{$blue};
+	--pele-radius: #{$border-radius};
+
+	--pele-series-1: #{$blue};
+	--pele-series-2: #{$green};
+	--pele-series-3: #{$red};
+	--pele-series-4: #{$purple};
+	--pele-series-5: #{$dark-grey};
+
+}
+
+
 /* -- ANIMATIONS -- */
 .sway {
     animation: sway 8s infinite;

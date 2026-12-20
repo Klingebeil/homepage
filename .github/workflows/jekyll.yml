@@ -28,6 +28,10 @@ jobs:
       - name: Setup Pages
         id: pages
         uses: actions/configure-pages@v6
+      - name: Validate references
+        run: |
+          bundle exec ruby _scripts/validate_references.rb
+          bundle exec ruby _tests/reference_system_test.rb
       - name: Build with Jekyll
         run: bundle exec jekyll build --baseurl "${{ steps.pages.outputs.base_path }}"
         env:

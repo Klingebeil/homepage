@@ -1,4 +1,5 @@
 ---
+reference-id: B-20220112-00
 layout: post
 published: true
 title: The five Levels of Hype
@@ -7,8 +8,8 @@ date: 2022-01-12
 teaser-img: 2022-01-12-teaser.png
 toc: true
 series: hype
-linked-notes:
-- sociology-of-expectations
+references:
+  - G-20211206-00
 ---
 
 For an upcoming zine project, I‘ve been buried deep under articles and papers on the phenomenon of “hype”. A topic that has been haunting me throughout my years working at the innovation team of the *Süddeutsche Zeitung* where I spent a sizable amount of time trying to cut through the barrage of trend reports, press releases, and tech reporting.

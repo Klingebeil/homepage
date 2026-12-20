@@ -1,4 +1,5 @@
 ---
+reference-id: B-20251113-00
 layout: post
 language: en
 title: "I explored a dead AI mega-facility"
@@ -7,7 +8,6 @@ date: 2025-11-13
 teaser-img: 2025-11-13-teaser.svg
 published: true
 toc: false
-linked-notes:
 ---
 
 <div class="hairline" style="padding: 20px;pointer-events: auto;border-radius: 20px;background: #fafeff;color: #006e81ff;font-size: 0.9em;margin-top: 30px;z-index: 100;transform: rotate(-0.2deg); box-shadow: 0px 1px 1px rgba(0, 110, 129, 0.02),

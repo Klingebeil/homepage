@@ -1,4 +1,5 @@
 ---
+reference-id: B-20240206-01
 layout: post
 language: en
 title: "Power and feasibility"
@@ -8,11 +9,11 @@ teaser-img: 2024-04-02-teaser.png
 published: true
 toc: true
 series: messy-middle
-linked-notes:
-    - 00-dark_matter
-    - 02-minimal_supportable_product
-    - 06-understanding-culture
-    - 11-infrastructuring
+references:
+  - G-20210111-06
+  - G-20210111-07
+  - G-20210401-00
+  - G-20230705-00
 ---
 
 (This article is a translation and slightly edited version of [an essay of mine with Springer Link](https://link.springer.com/chapter/10.1007/978-3-658-44894-3_6).)

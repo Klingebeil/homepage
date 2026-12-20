@@ -1,10 +1,11 @@
 ---
+reference-id: G-20250813-00
 layout: wikicrumb
 title: Chronocentrism
 first-commit: 2025-08-13
 last-updated: 2025-08-13
-linked-notes:
-- pop-futurism
+references:
+  - G-20250716-00
 ---
 
 _Chronocentrism_ is the belief that one’s own time is the most important in history, with past and future periods seen as lesser. Chronocentrists view the present as the central turning point of human history.

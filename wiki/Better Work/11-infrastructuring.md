@@ -1,10 +1,11 @@
 ---
+reference-id: G-20230705-00
 layout: wikicrumb
 title: Work Infrastructuring
 first-commit: 2023-07-5
 last-updated: 2023-07-9
-linked-notes:
-- stewardship
+references:
+  - G-20230730-00
 ---
 
 # Work Infrastructuring

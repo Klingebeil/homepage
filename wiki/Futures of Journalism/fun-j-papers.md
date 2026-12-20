@@ -1,4 +1,5 @@
 ---
+reference-id: G-20250708-00
 layout: wikicrumb
 title: Fun Journalism Papers
 first-commit: 2025-07-08

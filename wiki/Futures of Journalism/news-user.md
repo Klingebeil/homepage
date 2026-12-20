@@ -1,12 +1,13 @@
 ---
+reference-id: G-20250701-00
 layout: wikicrumb
 title: The News User
 first-commit: 2025-07-01
 last-updated: 2025-07-03
-linked-notes:
-- 06-understanding-culture
-- grounded-theory-of-innovation
-- 2025-02-07-against-the-user
+references:
+  - G-20210401-00
+  - G-20250506-01
+  - B-20250207-00
 ---
 
 # An Ontology of the News User

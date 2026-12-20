@@ -1,10 +1,10 @@
 ---
+reference-id: G-20260505-00
 layout: wikicrumb
 title: Masterfull Storytellers
 first-commit: 2026-05-05
 last-updated: 2026-05-05
 published: true
-linked-notes:
 
 ---
 

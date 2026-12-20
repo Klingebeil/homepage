@@ -1,0 +1,13 @@
+{%- capture reference_list_items -%}
+  {%- for reference-id in include.ids -%}
+    {%- capture reference_link -%}{%- include reference-link.html id=reference-id -%}{%- endcapture -%}
+    {%- assign reference_link = reference_link | strip -%}
+    {%- unless reference_link == empty -%}<li>{{ reference_link }}</li>{%- endunless -%}
+  {%- endfor -%}
+{%- endcapture -%}
+{%- unless reference_list_items == empty -%}
+<section class="reference-list">
+  {%- if include.heading -%}<h2 class="small mono-space uppercase">{{ include.heading | escape }}</h2>{%- endif -%}
+  <ul>{{ reference_list_items }}</ul>
+</section>
+{%- endunless -%}

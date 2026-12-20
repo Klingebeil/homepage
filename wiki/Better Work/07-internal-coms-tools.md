@@ -1,11 +1,12 @@
 ---
+reference-id: G-20211201-00
 layout: wikicrumb 
 title: Modern Internal Communication Practices
 status: "🌿"
 first-commit: 2021-12-01
 last-updated: 2022-12-28
-linked-notes:
-- project-narration
+references:
+  - G-20210323-00
 ---
 
 # Modern Internal Communication Practices

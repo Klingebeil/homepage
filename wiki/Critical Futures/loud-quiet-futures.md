@@ -1,12 +1,13 @@
 ---
+reference-id: G-20260616-00
 layout: wikicrumb
 title: "Loud vs. quiet Futuring"
 first-commit: 2026-06-16
 last-updated: 2026-06-16
-linked-notes:
-- pop-futurism
-- 02-sociology-of-expectations
-- masterfull-storytellers
+references:
+  - G-20250716-00
+  - G-20211206-00
+  - G-20260505-00
 ---
 
 # Loud vs. quiet futuring

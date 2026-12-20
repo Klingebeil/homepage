@@ -1,4 +1,5 @@
 ---
+reference-id: B-20260504-00
 layout: post
 language: de
 title: "Titel tbd"
@@ -7,7 +8,6 @@ date: 2026-05-04
 teaser-img: 2026-05-04-teaser.svg
 published: false
 toc: true
-linked-notes:
 ---
 
 Histories of innovation often make the mistake of treating innovation as a historical constant, as if the idea itself were timeless, universal, and free of historical baggage. This is, of course, false—as I would otherwise not be writing this article. 

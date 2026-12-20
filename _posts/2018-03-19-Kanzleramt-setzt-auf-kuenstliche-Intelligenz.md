@@ -1,4 +1,5 @@
 ---
+reference-id: B-20180319-00
 layout: post
 language: de
 title: "Kanzleramt setzt auf künstliche Intelligenz für Pressemitteilungen"

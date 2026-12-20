@@ -1,4 +1,5 @@
 ---
+reference-id: G-20210101-00
 layout: book 
 title: "Creating a Culture of Innovation: Design an Optimal Environment to Create and Execute New Ideas"
 author: Alexandra Deschamps-Sonsino 

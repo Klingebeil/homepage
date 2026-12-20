@@ -1,4 +1,5 @@
 ---
+reference-id: G-20230730-01
 layout: wikicrumb 
 title: Tacit Knowledge
 first-commit: 2023-07-30

@@ -1,4 +1,5 @@
 ---
+reference-id: B-20250306-00
 layout: post
 language: en
 title: "Tips for analysing Hype"

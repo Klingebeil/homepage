@@ -1,13 +1,14 @@
 ---
+reference-id: G-20210323-00
 layout: wikicrumb
 title: Project Narration
 first-commit: 2021-03-23
 last-updated: 2022-12-05
-linked-notes:
-- understanding-culture
-- internal-coms-tools
-- artefacts-of-work
-- living-docs
+references:
+  - G-20210401-00
+  - G-20211201-00
+  - G-20210111-04
+  - G-20220525-00
 ---
 
 # Project Narration

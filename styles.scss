@@ -5,10 +5,3 @@
 @use '../_sass/_layout.scss';
 @use '../_sass/_specialprojects.scss';
 @use '../_sass/_typography.scss';
-
-.diagram {
-    --pele-fg: #{$main-txt-color};
-    --pele-line: #{$main-txt-color};
-    --pele-surface: #{$light-grey};
-    --pele-accent: #{$blue};
-}

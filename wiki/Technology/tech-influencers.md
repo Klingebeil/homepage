@@ -1,11 +1,12 @@
 ---
+reference-id: G-20250908-00
 layout: wikicrumb
 title: Tech-Influencers (Towards a Theory)
 first-commit: 2025-09-08
 last-updated: 2026-02-26
-linked-notes:
-- diffusion
-- digital-folk-theories
+references:
+  - G-20250907-00
+  - G-20241128-00
 ---
 # Notes on Tech-Influencers (Towards a theory)
 

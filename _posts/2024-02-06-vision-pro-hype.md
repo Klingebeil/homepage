@@ -1,4 +1,5 @@
 ---
+reference-id: B-20240206-00
 layout: post
 language: en
 title: "The Vision Pro and the lack of hype"

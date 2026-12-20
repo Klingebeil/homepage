@@ -1,4 +1,5 @@
 ---
+reference-id: B-20251012-00
 layout: post
 language: en
 title: "What if the future doesn‘t matter?"
@@ -7,7 +8,6 @@ date: 2025-10-12
 teaser-img: 2025-10-12-teaser.svg
 published: true
 toc: true
-linked-notes:
 ---
 
 A couple of weeks ago, Mark Zuckerberg showed off a new iteration of *Meta*’s “smart glasses.” The fact that the live demos ran into [all sorts of technical problems](https://www.theverge.com/report/781673/meta-demo-fail-connect-2025-mark-zuckerberg-google-glass-steve-jobs-wi-fi) isn’t even the most interesting part of the whole thing. Personally, I find smart glasses as a product category totally boring — but that’s not really what I want to write about here.

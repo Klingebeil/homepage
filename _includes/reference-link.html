@@ -1,0 +1,11 @@
+{%- assign reference_items = site.posts | concat: site.portfolio | concat: site.pages -%}
+{%- assign reference_target = reference_items | where: "reference-id", include.id | first -%}
+{%- if reference_target and reference_target.published != false -%}
+  {%- assign reference_label = include.label | default: reference_target.title -%}
+  {%- if reference_target.external-link -%}
+    {%- assign reference_url = reference_target.external-link -%}
+  {%- else -%}
+    {%- assign reference_url = reference_target.url | relative_url -%}
+  {%- endif -%}
+  <a href="{{ reference_url | escape }}">{{ reference_label | escape }}</a>
+{%- endif -%}

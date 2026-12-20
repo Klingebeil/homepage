@@ -1,4 +1,5 @@
 ---
+reference-id: B-20191209-00
 layout: post
 language: de
 title: Was ist Boutique Publishing?

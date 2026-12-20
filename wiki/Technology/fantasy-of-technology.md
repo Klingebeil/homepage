@@ -1,4 +1,5 @@
 ---
+reference-id: G-20240524-00
 layout: wikicrumb
 title: Fantasy of Technology
 first-commit: 2024-05-24

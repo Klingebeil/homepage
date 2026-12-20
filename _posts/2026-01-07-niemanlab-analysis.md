@@ -1,4 +1,5 @@
 ---
+reference-id: B-20260107-00
 layout: post
 language: en
 title: "Future of Journalism Meta-Trends"
@@ -8,7 +9,6 @@ teaser-img: 2026-01-07-teaser.svg
 published: true
 series: ai-journalism
 toc: true
-linked-notes:
 ---
 
 At the end of 2025 I decided to crawl 14 years[^2] of *NiemanLab* predictions with the goal of looking for long-term patterns of how the future discourse has changed over the years.[^1]

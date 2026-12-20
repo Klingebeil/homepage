@@ -1,4 +1,5 @@
 ---
+reference-id: G-20231003-00
 layout: wikicrumb
 title: Quotes on Zines and Self-Publishing
 first-commit: 2023-10-03

@@ -1,10 +1,11 @@
 ---
+reference-id: G-20220307-00
 layout: wikicrumb 
 title: On Post-its
 first-commit: 2022-03-07
 last-updated: 2022-03-07
-linked-notes:
-- 10-ditching-the-post-it
+references:
+  - G-20230130-00
 ---
 
 # On Post-its

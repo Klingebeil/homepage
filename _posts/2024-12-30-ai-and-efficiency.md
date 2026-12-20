@@ -1,4 +1,5 @@
 ---
+reference-id: B-20241208-00
 layout: post
 language: en
 title: "AI and efficiency"
@@ -8,11 +9,11 @@ teaser-img: 2024-04-02-teaser.png
 published: false
 toc: true
 series: ai-journalism
-linked-notes:
-    - 00-dark_matter
-    - 02-minimal_supportable_product
-    - 06-understanding-culture
-    - 11-infrastructuring
+references:
+  - G-20210111-06
+  - G-20210111-07
+  - G-20210401-00
+  - G-20230705-00
 ---
 
 

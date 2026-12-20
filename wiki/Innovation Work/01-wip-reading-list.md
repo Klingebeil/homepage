@@ -1,4 +1,5 @@
 ---
+reference-id: G-20210123-00
 layout: wikicrumb 
 title: Work in Progress Reading List
 first-commit: 2021-01-23

@@ -1,4 +1,5 @@
 ---
+reference-id: B-20261026-00
 layout: post
 language: en
 title: "Humans, Loops, and Journalism"
@@ -8,7 +9,6 @@ date: 2026-10-26
 teaser-img: 2026-10-26-teaser.svg
 published: true
 toc: true
-linked-notes:
 ---
 
 The use of *AI* in companies is regularly plagued by a paradox: Why do the promised efficiency gains fail to materialize or fall short of expectations despite high investments and promises to the contrary?[^1]

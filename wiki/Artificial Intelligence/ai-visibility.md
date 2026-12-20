@@ -1,12 +1,13 @@
 ---
+reference-id: G-20250525-00
 layout: wikicrumb
 title: On the (in)visbility of AI
 first-commit: 2025-05-25
 last-updated: 2025-05-31
-linked-notes:
-- ai-chat-news
-- 03-innovation-and-language
-- permissive-uncertainty
+references:
+  - G-20250506-00
+  - G-20221203-00
+  - G-20240505-00
 ---
 
 # On the (in)visbility of AI

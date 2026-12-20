@@ -1,4 +1,5 @@
 ---
+reference-id: B-20200716-00
 layout: post
 language: de
 title: Innovation—Die Lücke zwischen Vorstellung und Realität

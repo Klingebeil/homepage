@@ -1,4 +1,5 @@
 ---
+reference-id: P-20260504-01
 layout: portfolio
 title: Talks & Workshops
 date: 2026-05-04

@@ -1,4 +1,5 @@
 ---
+reference-id: G-20221205-02
 layout: wikicrumb 
 title: Notes on gardening a design system
 first-commit: 2022-12-05

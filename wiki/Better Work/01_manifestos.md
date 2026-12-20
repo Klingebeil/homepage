@@ -1,4 +1,5 @@
 ---
+reference-id: G-20210111-02
 layout: wikicrumb
 title: Work Manifestos
 last-updated: 2021-02-21

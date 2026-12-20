@@ -1,9 +1,9 @@
 ---
+reference-id: G-20251201-00
 layout: wikicrumb
 title: Techno-Nihilism
 first-commit: 2025-12-01
 last-updated: 2025-12-01
-linked-notes:
 
 ---
 # Techno-Nihilism

@@ -1,4 +1,5 @@
 ---
+reference-id: B-20250822-00
 layout: post
 language: en
 title: "Sparkling capital reallocation"
@@ -8,8 +9,8 @@ teaser-img: 2025-08-22-teaser.svg
 published: true
 toc: false
 series: hype
-linked-notes:
-    - chronocentrism
+references:
+  - G-20250813-00
 ---
 
 I really dislike the term “technological revolution”. And with that I mean I loathe it. It‘s a cliché. It stops me from continuing to read whatever was written around it. It reeks of MBA, LinkedIn posts, and yet-another-startup-pitch-on-stage.

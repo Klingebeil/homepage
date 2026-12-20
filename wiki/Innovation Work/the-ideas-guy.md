@@ -1,4 +1,5 @@
 ---
+reference-id: G-20221228-00
 layout: wikicrumb 
 title: The Ideas Guy
 first-commit: 2022-12-28

@@ -1,4 +1,5 @@
 ---
+reference-id: G-20210101-03
 layout: book 
 title: "Just Enough Research"
 author: Erika Hall

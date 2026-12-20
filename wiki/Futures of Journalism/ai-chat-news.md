@@ -1,4 +1,5 @@
 ---
+reference-id: G-20250506-00
 layout: wikicrumb
 title: Why AI chat is a terrible interface for news
 first-commit: 2025-05-06

@@ -1,4 +1,5 @@
 ---
+reference-id: B-20250703-00
 layout: post
 language: en
 title: "Infrastructure research"
@@ -7,7 +8,6 @@ date: 2025-07-03
 teaser-img:
 published: false
 toc: true
-linked-notes:
 ---
 
 Welcome to the wonderful world of infrastructure! I orginially wrote this guide as a printed zine for a workshop at a conference. The goal was to help journalists understand their organization better by probing the debths of its infrastructure. This piece is a adapted and expanded version of it.

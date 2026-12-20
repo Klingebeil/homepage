@@ -1,4 +1,5 @@
 ---
+reference-id: G-20210111-00
 layout: wikicrumb 
 title: Critical AI Reading List
 first-commit: 2021-01-11

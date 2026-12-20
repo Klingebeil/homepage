@@ -1,10 +1,11 @@
 ---
+reference-id: G-20230130-00
 layout: wikicrumb 
 title: "An Experiment: Ditching the Post-It"
 first-commit: 2023-01-30
 last-updated: 2023-01-30
-linked-notes:
-- post-its
+references:
+  - G-20220307-00
 ---
 
 # Ditching the Post-It

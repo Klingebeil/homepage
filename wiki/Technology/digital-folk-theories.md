@@ -1,4 +1,5 @@
 ---
+reference-id: G-20241128-00
 layout: wikicrumb
 title: Digital Business Folk Theories
 first-commit: 2024-11-28

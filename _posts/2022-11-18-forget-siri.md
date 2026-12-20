@@ -1,4 +1,5 @@
 ---
+reference-id: B-20221118-00
 layout: post
 published: true
 title: How to write better ‘future of media’ scenarios

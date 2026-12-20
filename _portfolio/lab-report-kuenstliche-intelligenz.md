@@ -1,4 +1,5 @@
 ---
+reference-id: P-20230831-00
 layout: portfolio
 title: "Lab Report: Künstliche Intelligenz"
 date: 2023-08-31

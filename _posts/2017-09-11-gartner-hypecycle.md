@@ -1,4 +1,5 @@
 ---
+reference-id: B-20170911-00
 layout: post
 language: de
 title: "Was du über den Gartner Hype Cycle wissen solltest"

@@ -1,4 +1,5 @@
 ---
+reference-id: B-20210727-00
 layout: post
 published: true
 title: The Metaverse

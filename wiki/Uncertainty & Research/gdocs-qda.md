@@ -1,4 +1,5 @@
 ---
+reference-id: G-20250717-00
 layout: wikicrumb
 title: Qualitative Analysis in Google Docs
 first-commit: 2025-07-17

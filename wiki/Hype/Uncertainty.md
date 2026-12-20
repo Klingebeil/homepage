@@ -1,10 +1,10 @@
 ---
+reference-id: G-20260108-00
 layout: wikicrumb
 title: Uncertainty
 first-commit: 2026-01-08
 last-updated: 2026-01-08
 published: false
-linked-notes:
 
 ---
 

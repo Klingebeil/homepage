@@ -63,10 +63,7 @@
                 </div>
                 
                 {{ content }}
-                {% if page.linked-notes %}
-                    <div class="seg-line color-green mono-space small uppercase sp-tp-medium sp-bt-small"><h2 class="small left">Linked Notes</h2></div>
-                    {% include linked-notes.html %}
-                {% endif %}
+                {% include reference-list.html ids=page.references heading="Linked references" %}
             </article>
         </div>
         <!--<div class="column-25">

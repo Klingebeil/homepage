@@ -1,10 +1,11 @@
 ---
+reference-id: G-20250716-00
 layout: wikicrumb
 title: Pop-Futurism
 first-commit: 2025-07-16
 last-updated: 2025-07-16
-linked-notes:
-- chronocentrism
+references:
+  - G-20250813-00
 ---
 
 # Pop-Futurism

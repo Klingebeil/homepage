@@ -1,12 +1,13 @@
 ---
+reference-id: G-20250506-01
 layout: wikicrumb 
 title: A Grounded Theory of Innovation in Journalism
 first-commit: 2025-05-06
 last-updated: 2025-05-07
-linked-notes:
-- stewardship
-- dark_matter
-- trojan-horses
+references:
+  - G-20230730-00
+  - G-20210111-06
+  - G-20210101-06
 ---
 
 # A Grounded Theory of Innovation in Journalism

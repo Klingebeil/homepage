@@ -1,4 +1,5 @@
 ---
+reference-id: B-20191118-00
 layout: post
 title: "Debunking Myths About AI in the Newsroom"
 date: 2019-11-18

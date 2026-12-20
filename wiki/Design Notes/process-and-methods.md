@@ -1,4 +1,5 @@
 ---
+reference-id: G-20230106-00
 layout: wikicrumb 
 title: "Notes on Design Methods"
 first-commit: 2023-01-06

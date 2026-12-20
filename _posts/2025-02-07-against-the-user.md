@@ -1,4 +1,5 @@
 ---
+reference-id: B-20250207-00
 layout: post
 language: en
 title: "An argument against the news user"
@@ -7,10 +8,10 @@ date: 2025-02-07
 teaser-img: 2025-02-07-teaser.png
 published: true
 toc: false
-linked-notes:
-    - 06-understanding-culture
-    - grounded-theory-of-innovation
-    - news-user
+references:
+  - G-20210401-00
+  - G-20250506-01
+  - G-20250701-00
 ---
 
 I’ve seen more and more journalists refer to their audience as *users* of news and while this kind of heuristic can be useful, the *user* as a concept can also be dangerous.

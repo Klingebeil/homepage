@@ -1,4 +1,5 @@
 ---
+reference-id: P-20190101-01
 layout: portfolio
 title: "Research Zine: Luxury"
 date: 2019-01-01

@@ -1,4 +1,5 @@
 ---
+reference-id: B-20180107-00
 layout: post
 language: de
 title: "Kritische Notizen zur Blockchain"

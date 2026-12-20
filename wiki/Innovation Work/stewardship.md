@@ -1,13 +1,14 @@
 ---
+reference-id: G-20230730-00
 layout: wikicrumb 
 title: Notes on Stewardship
 first-commit: 2023-07-30
 last-updated: 2023-07-30
-linked-notes:
-- infrastructuring
-- minimal_supportable_product
-- dark_matter
-- trojan-horses
+references:
+  - G-20230705-00
+  - G-20210111-07
+  - G-20210111-06
+  - G-20210101-06
 ---
 
 # Notes on Stewardship

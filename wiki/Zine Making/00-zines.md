@@ -1,4 +1,5 @@
 ---
+reference-id: G-20220604-00
 layout: wikicrumb
 title: What is a zine?
 first-commit: 2022-06-04

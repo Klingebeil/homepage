@@ -45,6 +45,7 @@
             {% endif %}
             <h1 class="left pd-l-small">{{ page.title }}</h1>
             {{ content }}
+            {% include reference-list.html ids=page.references heading="Linked references" %}
             </div>
         </div>
     </div>

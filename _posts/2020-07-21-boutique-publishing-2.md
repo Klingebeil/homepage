@@ -1,4 +1,5 @@
 ---
+reference-id: B-20200721-00
 layout: post
 language: de
 title: Boutique Publishing, Part II
