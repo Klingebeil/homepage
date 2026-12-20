@@ -5,6 +5,8 @@ language: de
 title: "Was du über den Gartner Hype Cycle wissen solltest"
 date: 2017-09-11
 teaser-img: 2017-09-11-teaser.svg
+references:
+    - P-20220413-00
 ---
 
 Gartner hat seine Trendaufstellung [für 2018 veröffentlicht][1]. Hier sind ein paar Hinweise, die ich empfehle zu beachten, wenn man die Prognose interpretiert. Denn diese Grafik wird uns garantiert die nächsten 12 Monate in Vorträgen und Artikeln verfolgen.

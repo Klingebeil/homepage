@@ -10,6 +10,7 @@ toc: true
 series: hype
 references:
   - G-20211206-00
+  - P-20220413-00
 ---
 
 For an upcoming zine project, I‘ve been buried deep under articles and papers on the phenomenon of “hype”. A topic that has been haunting me throughout my years working at the innovation team of the *Süddeutsche Zeitung* where I spent a sizable amount of time trying to cut through the barrage of trend reports, press releases, and tech reporting.

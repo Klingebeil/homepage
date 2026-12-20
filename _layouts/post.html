@@ -21,6 +21,9 @@
                 <p>PUBLISHED: {{ page.date | date: "%d.%m.%Y" }}</p>
             </div>
             <div class="seg-line_dotted">
+                <p>ID: {{ page.reference-id }}</p>
+            </div>
+            <div class="seg-line_dotted">
                 <p>{% assign words = content | number_of_words %}{{words}} words — {{ words | divided_by:180 }} mins</p>
             </div>
             {% if page.series %}
