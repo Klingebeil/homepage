@@ -6,6 +6,10 @@ title: The Metaverse
 subtitle: Let‘s talk about that idea
 date: 2021-07-27
 teaser-img: 2021-07-27-teaser.png
+references:
+  - P-20220413-00
+  - G-20260505-00
+  - G-20211206-00
 ---
 
  In an interview with _The Verge_, [Mark Zuckerberg announced](https://www.theverge.com/22588022/mark-zuckerberg-facebook-ceo-metaverse-interview) that his newest goal is to build the "metaverse" through _Facebook_. And because this statement not only concerns the future of the Internet, but is also a good example of how Silicon Valley companies tend to operate, I think this is the right moment to take a closer look at all this.

@@ -7,6 +7,10 @@ subtitle: "A Theory"
 date: 2024-02-06
 series: hype
 teaser-img: 2024-02-06-teaser.png
+references:
+  - P-20220413-00
+  - G-20260505-00
+  - G-20211206-00
 ---
 
 New technologies are often accompanied by [varying amounts of hype](https://johannesklingebiel.de/2022/01/12/hype-as-a-scale.html) and wild speculations about their possible impact. This hype is in many ways notably absent from *Apple’s* new *Vision Pro*, though not for a lack of trying by some people. The main reason, in my opinion, is that the two main rhetorical tactics of amazement and fear simply don’t work for this new gadget.

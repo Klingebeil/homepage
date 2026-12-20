@@ -5,6 +5,10 @@ title: Why AI chat is a terrible interface for news
 first-commit: 2025-05-06
 last-updated: 2025-05-06
 subtitle: "Written by ChatGPT with light editing from me because apparently the system is more critical than some people in the industry."
+references:
+  - B-20250523-00
+  - G-20250525-00
+  - G-20250708-01
 ---
 
 Written by ChatGPT with light editing from me because apparently the system is more critical than some people in the industry.

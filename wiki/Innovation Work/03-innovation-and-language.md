@@ -4,6 +4,8 @@ layout: wikicrumb
 title: Innovation & Language
 first-commit: 2022-12-03
 latst-update: 2022-12-03
+references:
+  - G-20250525-00
 ---
 
 # Innovation & Language

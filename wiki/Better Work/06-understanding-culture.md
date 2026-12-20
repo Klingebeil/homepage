@@ -4,6 +4,12 @@ layout: wikicrumb
 title: Understanding Newsroom vs. Publisher Culture
 first-commit: 2021-04-01
 last-updated: 2022-12-05
+references:
+  - B-20240206-01
+  - B-20241208-00
+  - B-20250207-00
+  - G-20210323-00
+  - G-20250701-00
 ---
 
 # Understanding Culture

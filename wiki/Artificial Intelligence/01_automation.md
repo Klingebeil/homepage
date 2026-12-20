@@ -3,6 +3,8 @@ reference-id: G-20210111-01
 layout: wikicrumb 
 title: Understanding Automation
 first-commit: 2021-01-11
+references:
+  - B-20230417-00
 ---
 # Understanding Automation
 

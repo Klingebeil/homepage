@@ -4,6 +4,8 @@ layout: wikicrumb
 title: Fantasy of Technology
 first-commit: 2024-05-24
 last-updated: 2024-05-24
+references:
+  - G-20250907-00
 ---
 
 # Fantasy of Technology

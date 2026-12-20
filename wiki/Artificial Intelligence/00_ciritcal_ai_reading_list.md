@@ -5,6 +5,8 @@ title: Critical AI Reading List
 first-commit: 2021-01-11
 last-updated: 2021-01-11
 published: false
+references:
+  - B-20230417-00
 ---
 # A Critical AI Reading List
 {:.no_toc}

@@ -5,6 +5,11 @@ title: The Sociology of Expectations
 status: 🌿
 first-commit: 2021-12-06
 last-updated: 2021-12-06
+references:
+  - B-20210727-00
+  - B-20220112-00
+  - B-20240206-00
+  - G-20260616-00
 ---
 
 # The Sociology of Expectations

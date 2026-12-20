@@ -4,6 +4,9 @@ layout: wikicrumb
 title: Digital Business Folk Theories
 first-commit: 2024-11-28
 last-updated: 2026-04-14
+references:
+  - G-20250907-00
+  - G-20250908-00
 ---
 
 # Digital Business Folk Theories

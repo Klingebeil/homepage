@@ -8,6 +8,8 @@ references:
   - G-20230730-00
   - G-20210111-06
   - G-20210101-06
+  - B-20250207-00
+  - G-20250701-00
 ---
 
 # A Grounded Theory of Innovation in Journalism

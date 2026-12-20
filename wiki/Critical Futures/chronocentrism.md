@@ -6,6 +6,7 @@ first-commit: 2025-08-13
 last-updated: 2025-08-13
 references:
   - G-20250716-00
+  - B-20250822-00
 ---
 
 _Chronocentrism_ is the belief that one’s own time is the most important in history, with past and future periods seen as lesser. Chronocentrists view the present as the central turning point of human history.

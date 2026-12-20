@@ -9,6 +9,10 @@ first-commit: 2021-01-01
 category: Design Theory
 color-spine: "#FFFF00"
 color-text: "#050503"
+references:
+  - G-20210111-07
+  - G-20250506-01
+  - G-20230730-00
 ---
 If there‘s any book I would have wished to find on my desk when I first started out working in the innovation team at the _Süddeutsche Zeitung_ it would have been this. 
 

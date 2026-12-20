@@ -6,6 +6,10 @@ first-commit: 2026-05-05
 last-updated: 2026-05-05
 published: true
 
+references:
+  - B-20210727-00
+  - B-20240206-00
+  - G-20260616-00
 ---
 
 There‘s a *cliché* that is often used when talking about powerfull people in tech, such as the Elon Musk or Sam Altman. The cliché of the “masterful storyteller”. It is often used to justify the effect their visions have on the overall story Silicon Valley tells itself about the future, and thus on the broader economy.

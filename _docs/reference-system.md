@@ -17,6 +17,15 @@ references:
 
 The `references` array automatically displays a list on blog posts, portfolio projects, garden notes, and bookshelf entries. Links appear in the order specified. External blog entries link to their `external-link`. Empty lists do not display a heading.
 
+To add missing reciprocal links to these arrays, preview and then run:
+
+```sh
+ruby _scripts/sync_references.rb --dry-run
+ruby _scripts/sync_references.rb
+```
+
+The script preserves existing links and their order, and appends missing backlinks. It processes posts, portfolio items, and garden notes, including unpublished items. It does not turn inline links or separately named lists into backlinks, or remove links when another link is deleted. Run it again after changing references. Unknown IDs and unsupported YAML formats stop the script before any files are written.
+
 ## Placing references in content
 
 Use a literal ID for an inline link; the target's title is the default label:
@@ -49,6 +58,7 @@ References to unpublished or otherwise non-output content are omitted from lists
 ```sh
 bundle exec ruby _scripts/validate_references.rb
 bundle exec ruby _tests/reference_system_test.rb
+ruby _tests/sync_references_test.rb
 bundle exec jekyll build
 ```
 

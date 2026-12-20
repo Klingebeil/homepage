@@ -8,6 +8,7 @@ references:
   - G-20210401-00
   - G-20250506-01
   - B-20250207-00
+  - G-20250708-01
 ---
 
 # An Ontology of the News User

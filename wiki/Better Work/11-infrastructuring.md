@@ -6,6 +6,9 @@ first-commit: 2023-07-5
 last-updated: 2023-07-9
 references:
   - G-20230730-00
+  - B-20230723-00
+  - B-20240206-01
+  - B-20241208-00
 ---
 
 # Work Infrastructuring
