@@ -109,8 +109,8 @@ class ReferenceSystemTest
   end
 
   def test_reports_duplicate_invalid_and_missing_ids
-    write("wiki/duplicate.md", "---\ntitle: Duplicate\nreference_id: G-20200101-00\n---\n")
-    write("wiki/invalid.md", "---\ntitle: Invalid\nreference_id: G-20200230-00\nreferences:\n  - P-20200101-99\n---\n")
+    write("wiki/duplicate.md", "---\ntitle: Duplicate\nreference-id: G-20200101-00\n---\n")
+    write("wiki/invalid.md", "---\ntitle: Invalid\nreference-id: G-20200230-00\nreferences:\n  - P-20200101-99\n---\n")
     validator = ReferenceValidator.new(@root).validate
     assert validator.errors.any? { |error| error.include?("duplicate ID G-20200101-00") }
     assert validator.errors.any? { |error| error.include?("invalid date in reference-id") }
@@ -173,7 +173,7 @@ class ReferenceSystemTest
       "wiki/book.md" => ["book", "G-20200101-02", "wiki/book.html"]
     }
     sources.each do |path, (layout, id, _)|
-      write(path, "---\nlayout: #{layout}\ntitle: #{id == 'P-20200101-00' ? 'Project Title' : 'Source'}\nreference_id: #{id}\nreferences:\n  - P-20200101-00\n---\nContent\n")
+      write(path, "---\nlayout: #{layout}\ntitle: #{id == 'P-20200101-00' ? 'Project Title' : 'Source'}\nreference-id: #{id}\nreferences:\n  - P-20200101-00\n---\nContent\n")
     end
     site = Jekyll::Site.new(Jekyll.configuration(
       "source" => @root,
