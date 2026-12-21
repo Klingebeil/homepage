@@ -55,6 +55,15 @@ class ReferenceSynchronizerTest < Minitest::Test
     assert_includes read("wiki/d.md"), "references: [B-20200101-00] # empty"
   end
 
+  def test_recognizes_book_ids_and_adds_backlinks
+    write("_posts/a.md", "---\nreference-id: B-20200101-00\nreferences:\n  - D-20200101-00\n---\n")
+    write("wiki/book.md", "---\nlayout: book\nreference-id: D-20200101-00\n---\n")
+
+    sync
+
+    assert_includes read("wiki/book.md"), "references:\n  - B-20200101-00\n"
+  end
+
   def test_dry_run_does_not_write
     write("_posts/a.md", "---\nreference-id: B-20200101-00\nreferences: [G-20200101-00]\n---\n")
     note = "---\nreference-id: G-20200101-00\n---\n"

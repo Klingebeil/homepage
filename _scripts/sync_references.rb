@@ -3,7 +3,7 @@ require "optparse"
 require "psych"
 
 class ReferenceSynchronizer
-  ID_PATTERN = /\A([BPG])-(\d{8})-(\d{2,})\z/
+  ID_PATTERN = /\A([BPGD])-(\d{8})-(\d{2,})\z/
   FRONT_MATTER = /\A---[ \t]*\r?\n(.*?)^---[ \t]*(?:\r?\n|\z)/m
 
   def initialize(root)
@@ -76,7 +76,15 @@ class ReferenceSynchronizer
     end
     data = Psych.safe_load(front, permitted_classes: [Date, Time], aliases: true)
     id = data["reference-id"]
-    type = path.start_with?("_posts/") ? "B" : path.start_with?("_portfolio/") ? "P" : "G"
+    type = if path.start_with?("_posts/")
+             "B"
+           elsif path.start_with?("_portfolio/")
+             "P"
+           elsif data["layout"] == "book"
+             "D"
+           else
+             "G"
+           end
     id_match = id.is_a?(String) && ID_PATTERN.match(id)
     unless id_match && id_match[1] == type && format("%02d", id_match[3].to_i) == id_match[3]
       raise "#{path}: missing or invalid #{type} reference-id #{id.inspect}"

@@ -1,5 +1,5 @@
 ---
-reference-id: G-20210101-05
+reference-id: D-20210101-05
 layout: book 
 title: "The Social Photo: On Photography and Social Media"
 author: Nathan Jurgenson

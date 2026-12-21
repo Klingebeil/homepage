@@ -10,6 +10,7 @@ references:
   - G-20210111-07
   - G-20250506-01
   - G-20230730-00
+  - D-20210101-06
 ---
 # Dark Matter
 One of the most influential metaphors for my work is Dan Hill‘s „Dark Matter“ from his book „Dark Matter and Trojan Horses“.

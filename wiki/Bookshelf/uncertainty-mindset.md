@@ -1,5 +1,5 @@
 ---
-reference-id: G-20210101-07
+reference-id: D-20210101-07
 layout: book 
 title: "The Uncertainty Mindset: Innovation Insights from the Frontiers of Food"
 author: Vaughn Tan

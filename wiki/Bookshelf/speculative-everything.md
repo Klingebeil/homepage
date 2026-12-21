@@ -1,5 +1,5 @@
 ---
-reference-id: G-20210101-04
+reference-id: D-20210101-04
 layout: book 
 title: "Speculative Everything: Design, Fiction, and Social Dreaming"
 author: Anthony Dunne & Fiona Raby

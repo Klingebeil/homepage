@@ -10,8 +10,10 @@
         {%- assign prefix = '<sup class="color-green uppercase">Note</sup>' -%}
       {%- when 'P' -%}
         {%- assign prefix = '<sup class="color-purple uppercase">Project</sup>' -%}
+      {%- when 'D' -%}
+        {%- assign prefix = '<sup class="color-dark-green uppercase">Book</sup>' -%}
       {%- else -%}
-        {%- assign prefix = '<sup class="color-dark-gray uppercase">Project</sup>' -%}
+        {%- assign prefix = '<sup class="color-dark-gray uppercase">Other</sup>' -%}
     {%- endcase -%}
 
     {%- capture reference_link -%}

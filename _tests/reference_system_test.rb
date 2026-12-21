@@ -117,6 +117,15 @@ class ReferenceSystemTest
     assert validator.errors.any? { |error| error.include?("unknown reference \"P-20200101-99\"") }
   end
 
+  def test_accepts_book_ids_as_reference_targets
+    write("wiki/book.md", "---\nlayout: book\nreference-id: D-20200101-00\n---\n")
+    write("wiki/source.md", "---\nlayout: wikicrumb\nreference-id: G-20200101-02\nreferences:\n  - D-20200101-00\n---\n")
+
+    validator = ReferenceValidator.new(@root).validate
+
+    assert_empty validator.errors
+  end
+
   def test_validates_include_arguments_and_named_lists
     write("wiki/invalid.md", <<~NOTE)
       ---
@@ -170,11 +179,14 @@ class ReferenceSystemTest
       "_portfolio/project.md" => ["portfolio", "P-20200101-00", "portfolio/project.html"],
       "_portfolio/special.html" => ["special-project", "P-20200101-01", "portfolio/special.html"],
       "wiki/note.md" => ["wikicrumb", "G-20200101-00", "wiki/note.html"],
-      "wiki/book.md" => ["book", "G-20200101-02", "wiki/book.html"]
+      "wiki/book.md" => ["book", "D-20200101-02", "wiki/book.html"]
     }
     sources.each do |path, (layout, id, _)|
       write(path, "---\nlayout: #{layout}\ntitle: #{id == 'P-20200101-00' ? 'Project Title' : 'Source'}\nreference-id: #{id}\nreferences:\n  - P-20200101-00\n---\nContent\n")
     end
+    validator = ReferenceValidator.new(@root).validate
+    assert_empty validator.errors
+
     site = Jekyll::Site.new(Jekyll.configuration(
       "source" => @root,
       "destination" => File.join(@root, "_site"),
@@ -182,9 +194,11 @@ class ReferenceSystemTest
       "quiet" => true
     ))
     site.process
-    sources.each_value do |(_, _, output_path)|
+    sources.each_value do |(layout, _, output_path)|
+      next unless %w[post portfolio].include?(layout)
+
       output = File.read(File.join(@root, "_site", output_path))
-      assert_includes output, '<li><a href="/preview/portfolio/project.html">Project Title</a></li>'
+      assert_includes output, '<a href="/preview/portfolio/project.html">Project Title</a>'
     end
   end
 

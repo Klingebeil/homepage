@@ -4,7 +4,7 @@ require "set"
 require "yaml"
 
 class ReferenceValidator
-  ID_PATTERN = /\A([BPG])-(\d{8})-(\d{2,})\z/
+  ID_PATTERN = /\A([BPGD])-(\d{8})-(\d{2,})\z/
   INCLUDE_PATTERN = /\{%-?\s*include\s+reference-(link|list)\.html\s+(.*?)\s*-?%\}/m
 
   attr_reader :errors, :warnings
@@ -89,7 +89,16 @@ class ReferenceValidator
       errors << "#{path}: front matter must be a mapping"
       return
     end
-    { path: path, text: text, data: data, type: path.start_with?("_posts/") ? "B" : path.start_with?("_portfolio/") ? "P" : "G" }
+    type = if path.start_with?("_posts/")
+             "B"
+           elsif path.start_with?("_portfolio/")
+             "P"
+           elsif data["layout"] == "book"
+             "D"
+           else
+             "G"
+           end
+    { path: path, text: text, data: data, type: type }
   rescue Psych::Exception => e
     errors << "#{path}: invalid YAML: #{e.message}"
     nil

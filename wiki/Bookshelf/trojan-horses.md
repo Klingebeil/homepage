@@ -1,5 +1,5 @@
 ---
-reference-id: G-20210101-06
+reference-id: D-20210101-06
 layout: book 
 title: Dark Matter and Trojan Horses — A Strategic Design Vocabulary
 author: Dan Hill
@@ -13,6 +13,7 @@ references:
   - G-20210111-07
   - G-20250506-01
   - G-20230730-00
+  - G-20210111-06
 ---
 If there‘s any book I would have wished to find on my desk when I first started out working in the innovation team at the _Süddeutsche Zeitung_ it would have been this. 
 

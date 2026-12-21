@@ -1,10 +1,10 @@
 # Internal references
 
-Each blog post, portfolio item, and garden note (including bookshelf entries) has a permanent `reference-id` in its front matter. Garden index pages do not need IDs.
+Each blog post, portfolio item, garden note, and document or book entry has a permanent `reference-id` in its front matter. Garden index pages do not need IDs.
 
 ## Assigning an ID
 
-Use `B-YYYYMMDD-NN` for a blog post, `P-YYYYMMDD-NN` for a portfolio item, and `G-YYYYMMDD-NN` for a garden note. The date is the original publication date for posts and projects and the `first-commit` date for garden notes. The final number starts at `00` for each type and date, then increases (`01`, `02`, …, `99`, `100`). Check existing IDs before assigning the next unused number.
+Use `B-YYYYMMDD-NN` for a blog post, `P-YYYYMMDD-NN` for a portfolio item, `G-YYYYMMDD-NN` for a garden note, and `D-YYYYMMDD-NN` for a document or book entry (`layout: book`). The date is the original publication date for posts and projects and the `first-commit` date for garden notes and books. The final number starts at `00` for each type and date, then increases (`01`, `02`, …, `99`, `100`). Check existing IDs before assigning the next unused number.
 
 Keep the ID unchanged when renaming, moving, updating, or correcting the date of content. Never reuse an ID. For example:
 
@@ -13,6 +13,7 @@ reference-id: B-20261026-00
 references:
   - G-20220525-00
   - P-20240201-00
+  - D-20210101-00
 ```
 
 The `references` array automatically displays a list on blog posts, portfolio projects, garden notes, and bookshelf entries. Links appear in the order specified. External blog entries link to their `external-link`. Empty lists do not display a heading.
