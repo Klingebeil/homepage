@@ -43,12 +43,12 @@
             return;
         }
 
-        const browserWidth = $(".column-100").width();
+        const browserWidth = $(window).width();
         // console.log("---> browserWidth: " + browserWidth) // Log browserWidth
         // console.log("---> $postTitle.position().left: " + $postTitle.position().left)
         // console.log("---> $postTitle.outerWidth(): " + $postTitle.outerWidth())
         // const startPosition = $postTitle.position().left + $postTitle.outerWidth() + sideNoteStartMargin;
-        const startPosition = $postTitle.position().left + $postTitle.width() + sideNoteStartMargin;
+        const startPosition = $postTitle.offset().left + $postTitle.outerWidth() + sideNoteStartMargin;
         // console.log("---> startPosition: " + startPosition) // Log startPosition
        
         $(".sidenote").remove(); // remove any existing side notes to begin
@@ -73,10 +73,26 @@
         const $fnItems = $footnotes.find("ol li");
 
         // Insert corresponding footnote number
-        $("sup").each(function (index) {
-            const $footnoteHtml = $fnItems.eq(index).html();
-            const footnoteNumber = index + 1;
-            createSideNote($(this), $footnoteHtml, startPosition, footnoteNumber);
+        $("sup[id^='fnref:']").each(function () {
+            const $reference = $(this);
+            const $link = $reference.find("a[href^='#fn:']").first();
+            const footnoteId = $link.attr("href");
+
+            if (!footnoteId) {
+                return;
+            }
+
+            const footnote = document.getElementById(footnoteId.slice(1));
+            if (!footnote) {
+                return;
+            }
+
+            const footnoteNumber = $fnItems.index(footnote) + 1;
+            if (footnoteNumber < 1) {
+                return;
+            }
+
+            createSideNote($reference, $(footnote).html(), startPosition, footnoteNumber);
         });
 
         $footnotes.hide();
@@ -114,7 +130,7 @@
         }*/
 
         // Check for collision with existing side notes
-        $(".sidenote").each(function() {
+        $(".sidenote").not(div).each(function() {
             const existingTop = $(this).offset().top;
             const existingBottom = existingTop + $(this).outerHeight();
             const newTop = topPosition.top;
