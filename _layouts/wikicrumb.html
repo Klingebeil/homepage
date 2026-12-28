@@ -45,17 +45,15 @@
           </svg>
           {% include reference-list.html ids=page.references heading="Linked notes" %}
         </div>
-        <div class="column-50">
-            <article class="article-wrapper full-width wiki bg-light-green pd-small pd-bt-medium hairline shadow-green" id="contents">
+        <div class="column-75">
+            <div class="seg-line color-green"></div>
+            <article class="article-wrapper wiki pd-small pd-bt-medium" id="contents">
               {{ content }}
             </article>
-        </div>
-        <div class="column-25">
-          <div class="seg-line color-green resp-no-display"></div>
-          <!--<p class="mono-space small color-green"><span class="uppercase">Linked Notes</span>-->
         </div>
       </div>
     
     {% include footer.html %}
+    {% include sidenotes.html %}
 </body>
 </html>

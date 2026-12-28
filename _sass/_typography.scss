@@ -18,12 +18,12 @@ body {
 }
 
 /* -- TYPOGRAPHY MODIFIERS -- */
-.color-red {color: $red !important;}
-.color-green {color: $green !important;}
-.color-red {color: $red !important;}
-.color-dark-gray {color: $dark-grey !important;}
-.color-light-gray {color: $light-grey !important;}
-.color-text {color: $main-txt-color !important;}
+.color-red {color: $red;}
+.color-green {color: $green;}
+.color-red {color: $red;}
+.color-dark-gray {color: $dark-grey;}
+.color-light-gray {color: $light-grey;}
+.color-text {color: $main-txt-color;}
 
 .uppercase {
 	text-transform: uppercase;
@@ -347,6 +347,14 @@ li {
 		text-align: left;
 		padding-bottom: 16px;
 		border-bottom: 1px solid $green;
+	}
+
+	.footnotes p{
+		color: $green !important;
+	}
+	
+	.sidenote p{
+		color: $green !important;
 	}
 }
 
