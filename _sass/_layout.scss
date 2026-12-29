@@ -94,8 +94,7 @@ body {
 	padding: 0px 20px 0px 20px;
 
 	max-width: 1200px;
-	margin-left: auto;
-	margin-right: auto;
+	margin: 0 auto;
 }
 
 .flex { display: flex; flex-direction: row; gap: $spacing-small;}
@@ -111,6 +110,7 @@ body {
 .justify-start {justify-content: flex-start;}
 .justify-between {justify-content: space-between;}
 .items-center {align-items: center;}
+.items-start {align-items: flex-start;}
 
 .w-100 {width: 100%;}
 .w-50 {width: 50%;}
