@@ -7,7 +7,7 @@ class ReferenceSystemTest
     @root = Dir.mktmpdir("reference-test-")
     write("_config.yml", "baseurl: /preview\ncollections:\n  portfolio:\n    output: true\n  memos:\n    output: true\n")
     FileUtils.mkdir_p(File.join(@root, "_includes"))
-    %w[reference-link.html reference-list.html].each do |name|
+    %w[reference-link.html reference-list.html reference-prefix.html].each do |name|
       FileUtils.cp(File.expand_path("../_includes/#{name}", __dir__), File.join(@root, "_includes", name))
     end
     write("_layouts/test.html", <<~LIQUID)
@@ -103,6 +103,8 @@ class ReferenceSystemTest
     refute_includes output, "Future Secret"
     lists = output.scan(%r{<section class="reference-list".*?</section>}m)
     assert_equal 2, lists.size
+    assert_includes lists[0], '<sup class="color-purple uppercase">Project</sup>'
+    assert_includes lists[0], '<sup class="color-green uppercase">Note</sup>'
     assert_operator lists[0].index("Project Title"), :<, lists[0].index("Garden Note")
     assert_operator lists[1].index("Garden Note"), :<, lists[1].index("Project Title")
     assert_operator lists[1].index("Project Title"), :<, lists[1].index("External Article")
