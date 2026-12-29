@@ -7,6 +7,8 @@ date: 2020-12-12
 category: zine
 summary: "A printed zine documenting in German the experiences and learnings from three years of work in the innovation team of the <em>Süddeutsche Zeitung</em>."
 published: true
+references:
+  - G-20210123-00
 ---
 
 <head>
@@ -89,6 +91,8 @@ published: true
         <p><a class="button" href="/portfolio">PORTFOLIO</a> / {{page.title}}</p>
         <div class="seg-line_dotted"></div>
         <p>PUBLISHED: {{ page.date | date: "%d.%m.%Y" }}</p>
+        <div class="seg-line_dotted"></div>
+        <p>{% include reference-list.html ids=page.references %}</p>
         <div class="seg-line "></div>
     </div>
     <div class="column-50">
