@@ -37,6 +37,19 @@ See {% include reference-link.html id="M-20220525-00" %}.
 See {% include reference-link.html id="P-20240201-00" label="the project" %}.
 ```
 
+To display only the colored reference type label, use:
+
+```liquid
+{% include reference-prefix.html id="P-20240201-00" %}
+```
+
+The label can also be placed next to a separate link:
+
+```liquid
+{% include reference-prefix.html id="P-20240201-00" %}
+{% include reference-link.html id="P-20240201-00" %}
+```
+
 To place a list exactly where you want it, give it a separate front-matter array:
 
 ```yaml

@@ -1,0 +1,15 @@
+{%- assign reference_prefix_letter = include.id | slice: 0, 1 | upcase -%}
+{%- case reference_prefix_letter -%}
+  {%- when 'B' -%}
+    <sup class="color-dark-gray uppercase">Blog</sup>
+  {%- when 'G' -%}
+    <sup class="color-green uppercase">Note</sup>
+  {%- when 'P' -%}
+    <sup class="color-purple uppercase">Project</sup>
+  {%- when 'D' -%}
+    <sup class="color-dark-green uppercase">Book</sup>
+  {%- when 'M' -%}
+    <sup class="color-dark-gray uppercase">Memo</sup>
+  {%- else -%}
+    <sup class="color-dark-gray uppercase">Other</sup>
+{%- endcase -%}

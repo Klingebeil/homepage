@@ -1,31 +1,19 @@
 {%- capture reference_list_items -%}
   {%- for reference-id in include.ids -%}
 
-    {%- assign first_letter = reference-id | slice: 0, 1 | upcase -%}
-
-    {%- case first_letter -%}
-      {%- when 'B' -%}
-        {%- assign prefix = '<sup class="color-dark-gray uppercase">Blog</sup>' -%}
-      {%- when 'G' -%}
-        {%- assign prefix = '<sup class="color-green uppercase">Note</sup>' -%}
-      {%- when 'P' -%}
-        {%- assign prefix = '<sup class="color-purple uppercase">Project</sup>' -%}
-      {%- when 'D' -%}
-        {%- assign prefix = '<sup class="color-dark-green uppercase">Book</sup>' -%}
-      {%- when 'M' -%}
-        {%- assign prefix = '<sup class="color-dark-gray uppercase">Memo</sup>' -%}
-      {%- else -%}
-        {%- assign prefix = '<sup class="color-dark-gray uppercase">Other</sup>' -%}
-    {%- endcase -%}
+    {%- capture reference_prefix -%}
+      {%- include reference-prefix.html id=reference-id -%}
+    {%- endcapture -%}
 
     {%- capture reference_link -%}
       {%- include reference-link.html id=reference-id -%}
     {%- endcapture -%}
 
     {%- assign reference_link = reference_link | strip -%}
+    {%- assign reference_prefix = reference_prefix | strip -%}
 
     {%- unless reference_link == empty -%}
-      <li class="reference-link">{{ prefix }} {{ reference_link }}</li>
+      <li class="reference-link">{{ reference_prefix }} {{ reference_link }}</li>
     {%- endunless -%}
 
   {%- endfor -%}
