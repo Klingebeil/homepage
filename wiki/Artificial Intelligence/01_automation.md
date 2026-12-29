@@ -25,7 +25,15 @@ references:
 
 Keeping this in mind, almost every new technology can be placed in one of the following quadrants.
 
-![](/img/wiki-automation-graph.svg)
+```mermaid
+quadrantChart
+    x-axis Management --> Labor
+    y-axis Augmentation --> Automation
+    quadrant-1 Management & Augmentation
+    quadrant-2 Labor & Augmentation
+    quadrant-3 Management & Automation
+    quadrant-4 Labor & Automation
+```
 
 # Tomatoes, Tomatoes
 
