@@ -40,9 +40,16 @@ title: Digital Garden
             <span class="mono-space note-count micro pd-l-small">({{folderCount | size | minus:1}} Entries)</span>
           </h2>
           <ul style="padding-left: 0;">
+              {% assign folderNotes = "" | split: "" %}
               {% for note in site.pages %}
                 {% if note.path contains folderPath %}
                   {% unless note.path contains "index." %}
+                    {% assign folderNotes = folderNotes | push: note %}
+                  {% endunless %}
+                {% endif %}
+              {% endfor %}
+              {% assign folderNotes = folderNotes | sort: "last-updated" | reverse %}
+              {% for note in folderNotes %}
                     <li class="row justify-between items-center" style="list-style-type: none;">
                       <h4 style="margin: 5px 0;"><a href="{{ note.url }}" style="text-decoration: none; margin: 0;">{{ note.title }}</a>
                       {% if note.reference-id %}
@@ -51,8 +58,6 @@ title: Digital Garden
                       </h4>
                       <span class="mono-space small">{{note.last-updated | date: "%Y"}}</span>
                     </li>
-                  {% endunless %}
-                {% endif %}
               {% endfor %}
             </ul>
           <div class="seg-line color-green"></div>
