@@ -7,6 +7,7 @@
   <title>{{ page.title }}</title>
 </head>
 <body>
+  <div class="page">
   
   {% assign notes = site.pages | where_exp: "item" , "item.path contains folderfilter" | reverse %}
 
@@ -68,5 +69,6 @@
   </div>
 
 {% include footer.html %}
+  </div>
 </body>
 </html>
