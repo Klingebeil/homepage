@@ -1,9 +1,10 @@
 ---
-reference-id: G-20240524-00
+reference-id: M-20240524-00
 layout: wikicrumb
 title: Fantasy of Technology
 first-commit: 2024-05-24
 last-updated: 2024-05-24
+category: Memo
 references:
   - G-20250907-00
 ---

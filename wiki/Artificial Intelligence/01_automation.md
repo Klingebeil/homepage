@@ -1,8 +1,9 @@
 ---
-reference-id: G-20210111-01
+reference-id: M-20210111-01
 layout: wikicrumb 
 title: Understanding Automation
 first-commit: 2021-01-11
+category: Memo
 references:
   - B-20230417-00
 ---

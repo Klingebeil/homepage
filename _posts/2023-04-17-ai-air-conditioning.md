@@ -9,7 +9,7 @@ teaser-img: 2023-04-17-teaser.png
 series: ai-journalism
 references:
   - G-20210111-00
-  - G-20210111-01
+  - M-20210111-01
 ---
 
 

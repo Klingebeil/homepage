@@ -9,8 +9,8 @@ teaser-img: 2025-02-07-teaser.png
 published: true
 toc: false
 references:
-  - G-20210401-00
-  - G-20250506-01
+  - M-20210401-00
+  - M-20250506-01
   - G-20250701-00
 ---
 

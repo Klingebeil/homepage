@@ -12,6 +12,8 @@
         {%- assign prefix = '<sup class="color-purple uppercase">Project</sup>' -%}
       {%- when 'D' -%}
         {%- assign prefix = '<sup class="color-dark-green uppercase">Book</sup>' -%}
+      {%- when 'M' -%}
+        {%- assign prefix = '<sup class="color-dark-gray uppercase">Memo</sup>' -%}
       {%- else -%}
         {%- assign prefix = '<sup class="color-dark-gray uppercase">Other</sup>' -%}
     {%- endcase -%}
@@ -23,7 +25,7 @@
     {%- assign reference_link = reference_link | strip -%}
 
     {%- unless reference_link == empty -%}
-      <li>{{ prefix }} {{ reference_link }}</li>
+      <li class="reference-link">{{ prefix }} {{ reference_link }}</li>
     {%- endunless -%}
 
   {%- endfor -%}
@@ -36,6 +38,6 @@
         {{ include.heading | escape }}
       </h2>
     {%- endif -%}
-    <ul>{{ reference_list_items }}</ul>
+    <ul class="reference-list-items">{{ reference_list_items }}</ul>
   </section>
 {%- endunless -%}

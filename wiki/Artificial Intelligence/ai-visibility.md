@@ -1,11 +1,11 @@
 ---
-reference-id: G-20250525-00
+reference-id: M-20250525-00
 layout: wikicrumb
 title: On the (in)visbility of AI
 first-commit: 2025-05-25
 last-updated: 2025-05-31
 references:
-  - G-20250506-00
+  - M-20250506-00
   - G-20221203-00
   - G-20240505-00
 ---

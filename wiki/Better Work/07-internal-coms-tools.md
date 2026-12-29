@@ -1,10 +1,11 @@
 ---
-reference-id: G-20211201-00
+reference-id: M-20211201-00
 layout: wikicrumb 
 title: Modern Internal Communication Practices
 status: "🌿"
 first-commit: 2021-12-01
 last-updated: 2022-12-28
+category: Memo
 references:
   - G-20210323-00
 ---

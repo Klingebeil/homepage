@@ -4,6 +4,7 @@ layout: wikicrumb
 title: Reading Recommendations on Hype
 first-commit: 2021-01-11
 last-updated: 2023-02-09
+category: List
 references:
     - P-20220413-00
 ---

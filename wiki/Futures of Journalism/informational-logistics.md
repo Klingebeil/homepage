@@ -1,12 +1,13 @@
 ---
-reference-id: G-20250708-01
+reference-id: M-20250708-01
 layout: wikicrumb
 title: Informational logistics
 first-commit: 2025-07-08
 last-updated: 2025-08-06
+category: Memo
 references:
   - G-20250701-00
-  - G-20250506-00
+  - M-20250506-00
 ---
 
 # Informational logistics

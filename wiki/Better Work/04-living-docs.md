@@ -1,9 +1,10 @@
 ---
-reference-id: G-20220525-00
+reference-id: M-20220525-00
 layout: wikicrumb
 title: Living Docs
 first-commit: 2022-05-25
 last-updated: 2022-12-05
+category: Memo
 references:
   - G-20210323-00
 ---

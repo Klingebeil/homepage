@@ -718,6 +718,12 @@ details[open] > summary {
 	// border-top: 1px dashed $dark-grey;
 }
 
+.reference-list-items {
+	margin: 0px;
+	padding: 0px;
+	list-style: none;
+}
+
 /* -- WIKI -- */
 /* BREADCRUMBS NAVIGATION */
 #breadcrumbs {

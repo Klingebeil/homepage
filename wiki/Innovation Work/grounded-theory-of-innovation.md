@@ -1,9 +1,10 @@
 ---
-reference-id: G-20250506-01
+reference-id: M-20250506-01
 layout: wikicrumb 
 title: A Grounded Theory of Innovation in Journalism
 first-commit: 2025-05-06
 last-updated: 2025-05-07
+category: Memo
 references:
   - G-20230730-00
   - G-20210111-06

@@ -1,14 +1,15 @@
 ---
-reference-id: G-20250506-00
+reference-id: M-20250506-00
 layout: wikicrumb
 title: Why AI chat is a terrible interface for news
 first-commit: 2025-05-06
 last-updated: 2025-05-06
 subtitle: "Written by ChatGPT with light editing from me because apparently the system is more critical than some people in the industry."
+category: Memo
 references:
   - B-20250523-00
-  - G-20250525-00
-  - G-20250708-01
+  - M-20250525-00
+  - M-20250708-01
 ---
 
 Written by ChatGPT with light editing from me because apparently the system is more critical than some people in the industry.

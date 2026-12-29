@@ -3,7 +3,7 @@ require "optparse"
 require "psych"
 
 class ReferenceSynchronizer
-  ID_PATTERN = /\A([BPGD])-(\d{8})-(\d{2,})\z/
+  ID_PATTERN = /\A([BPGDM])-(\d{8})-(\d{2,})\z/
   FRONT_MATTER = /\A---[ \t]*\r?\n(.*?)^---[ \t]*(?:\r?\n|\z)/m
 
   def initialize(root)
@@ -50,7 +50,7 @@ class ReferenceSynchronizer
 
   def content_paths
     Dir.chdir(@root) do
-      Dir.glob("{_posts/*,_portfolio/*,wiki/**/*.{md,markdown,html}}").select do |path|
+      Dir.glob("{_posts/*,_portfolio/*,_memos/*,wiki/**/*.{md,markdown,html}}").select do |path|
         File.file?(path) && path.match?(/\.(md|markdown|html)\z/i) &&
           !(path.start_with?("wiki/") && File.basename(path).match?(/\Aindex[.-]/i))
       end.sort
@@ -76,12 +76,18 @@ class ReferenceSynchronizer
     end
     data = Psych.safe_load(front, permitted_classes: [Date, Time], aliases: true)
     id = data["reference-id"]
-    type = if path.start_with?("_posts/")
+    type = if id.is_a?(String) && id.start_with?("M-")
+             "M"
+           elsif path.start_with?("_posts/")
              "B"
            elsif path.start_with?("_portfolio/")
              "P"
+           elsif path.start_with?("_memos/")
+             "M"
            elsif data["layout"] == "book"
              "D"
+           elsif data["layout"] == "memo"
+             "M"
            else
              "G"
            end

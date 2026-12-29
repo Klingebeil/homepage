@@ -5,7 +5,7 @@ title: Permissive Uncertainty
 first-commit: 2024-05-05
 last-updated: 2024-05-05
 references:
-  - G-20250525-00
+  - M-20250525-00
 ---
 
 # Permissive Uncertainty

@@ -1,9 +1,10 @@
 ---
-reference-id: G-20210401-00
+reference-id: M-20210401-00
 layout: wikicrumb
 title: Understanding Newsroom vs. Publisher Culture
 first-commit: 2021-04-01
 last-updated: 2022-12-05
+category: Memo
 references:
   - B-20240206-01
   - B-20241208-00

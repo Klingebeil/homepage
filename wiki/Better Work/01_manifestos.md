@@ -2,6 +2,7 @@
 reference-id: G-20210111-02
 layout: wikicrumb
 title: Work Manifestos
+category: List
 last-updated: 2021-02-21
 first-commit: 2021-01-11
 ---

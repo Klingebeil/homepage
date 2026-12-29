@@ -1,9 +1,10 @@
 ---
-reference-id: G-20250908-00
+reference-id: M-20250908-00
 layout: wikicrumb
 title: Tech-Influencers (Towards a Theory)
 first-commit: 2025-09-08
 last-updated: 2026-02-26
+category: Memo
 references:
   - G-20250907-00
   - G-20241128-00

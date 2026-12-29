@@ -4,7 +4,7 @@ require "set"
 require "yaml"
 
 class ReferenceValidator
-  ID_PATTERN = /\A([BPGD])-(\d{8})-(\d{2,})\z/
+  ID_PATTERN = /\A([BPGDM])-(\d{8})-(\d{2,})\z/
   INCLUDE_PATTERN = /\{%-?\s*include\s+reference-(link|list)\.html\s+(.*?)\s*-?%\}/m
 
   attr_reader :errors, :warnings
@@ -39,7 +39,8 @@ class ReferenceValidator
     site = Jekyll::Site.new(config)
     site.reset
     site.read
-    visible_items = (site.posts.docs + site.collections.fetch("portfolio").docs + site.pages)
+    visible_items = (site.posts.docs + site.collections.fetch("portfolio").docs +
+      site.collections.fetch("memos").docs + site.pages)
       .select { |item| item.data["published"] != false }
     visible = visible_items.filter_map { |item| item.data["reference-id"] }.to_set
     visible_paths = visible_items.map(&:relative_path).to_set
@@ -62,7 +63,7 @@ class ReferenceValidator
 
   def content_paths
     Dir.chdir(@root) do
-      Dir.glob("{_posts/*,_portfolio/*,wiki/**/*.{md,markdown,html}}")
+      Dir.glob("{_posts/*,_portfolio/*,_memos/*,wiki/**/*.{md,markdown,html}}")
         .select do |path|
           File.file?(path) && path.match?(/\.(md|markdown|html)\z/i) &&
             !(path.start_with?("wiki/") && File.basename(path).match?(/\Aindex[.-]/i))
@@ -89,12 +90,19 @@ class ReferenceValidator
       errors << "#{path}: front matter must be a mapping"
       return
     end
-    type = if path.start_with?("_posts/")
+    id = data["reference-id"]
+    type = if id.is_a?(String) && id.start_with?("M-")
+             "M"
+           elsif path.start_with?("_posts/")
              "B"
            elsif path.start_with?("_portfolio/")
              "P"
+           elsif path.start_with?("_memos/")
+             "M"
            elsif data["layout"] == "book"
              "D"
+           elsif data["layout"] == "memo"
+             "M"
            else
              "G"
            end

@@ -5,9 +5,9 @@ title: Adoption of Technology & Diffusion
 first-commit: 2025-09-07
 last-updated: 2025-09-07
 references:
-  - G-20240524-00
+  - M-20240524-00
   - G-20241128-00
-  - G-20250908-00
+  - M-20250908-00
 published: false
 ---
 

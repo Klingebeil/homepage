@@ -1,9 +1,10 @@
 ---
-reference-id: G-20210111-04
+reference-id: M-20210111-04
 layout: wikicrumb 
 title: Artefacts of Work
 first-commit: 2021-01-11
 last-updated: 2022-12-28
+category: Memo
 references:
   - G-20210323-00
 ---

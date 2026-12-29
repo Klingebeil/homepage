@@ -4,6 +4,9 @@ layout: wikicrumb
 title: Work in Progress Reading List
 first-commit: 2021-01-23
 last-updated: 2022-12-18
+category: List
+references:
+- P-20201212-00
 ---
 
 # Work in Progress Reading List
